@@ -1,0 +1,132 @@
+body{
+    background-color: rgb(72, 102, 190);
+    background: url(https://wallpapers.com/images/hd/news-studio-background-76xgylidicak0vju.jpg);
+    margin: 0;
+}
+
+.header{
+    background: #184aff;    
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+}
+
+.Noticia1{ background: rgb(97, 77, 250);}
+.Noticia2{ background: rgba(70, 255, 125, 0.919);}
+.NoticiaPrincipal{ background: rgb(36, 8, 247);}
+.NoticiaPrincipal2{ background: rgb(63, 236, 255);}
+.NoticiaExtra{ background: rgb(198, 178, 198);}
+
+.nav-amarillo{
+    background-color: rgb(255, 242, 0);
+    padding: 0px;
+}
+
+.nav-amarillo ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-lista{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-lista li{
+    font-weight: bold;
+    cursor: pointer;
+    padding: 50px 200px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.5s ease;
+}
+
+.nav-lista li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    display: block;
+}
+
+.nav-lista li:hover {
+    background: rgb(131, 164, 255);
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+}
+
+.section{
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.section1{
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.Info{
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1;
+    transition: 0.5s ease;
+    box-shadow: 10px 10px 20px black;
+    border: 10px solid #333;
+}
+
+.Info:hover{
+    transform: scale(1.05);
+    box-shadow: black;
+    background-color: rgb(250, 250, 250);
+}
+
+.NoticiaPrincipal1{
+    background: rgb(255, 126, 126);
+    margin: 0 auto;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 10px;
+    border: 10px solid #333;
+}
+
+.NoticiaPrincipal1:hover{
+    background: rgb(213, 255, 75);
+    transition: 0.5s ease;
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1;
+    background-color: rgb(250, 250, 250);
+}
+
+.Info1{
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1;
+    transition: 0.5s ease;
+    box-shadow: 10px 10px 20px black;
+    border: 10px solid #333;
+}
+
+.Info1:hover{
+    transform: scale(1.05);
+    box-shadow: black;
+    box-shadow: 10px 10px 20px black;
+    background-color: rgb(250, 250, 250);
+}
+
+.footer{
+    background: rgb(43, 255, 117);    
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+}
